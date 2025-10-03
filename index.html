@@ -3,64 +3,70 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Flipkart Mock Homepage</title>
+    <title>Flipkart Mock Order Page</title>
     <style>
-        body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f1f3f6; }
         header { background-color: #2874f0; color: white; padding: 10px 20px; display: flex; align-items: center; justify-content: space-between; }
         header h1 { margin: 0; }
-        .search-bar { flex: 1; margin: 0 20px; }
-        .search-bar input { width: 100%; padding: 5px; border-radius: 2px; border: none; }
-        nav { background-color: #f1f3f6; padding: 10px 20px; }
-        nav a { margin-right: 15px; text-decoration: none; color: #2874f0; font-weight: bold; }
-        .products { display: flex; flex-wrap: wrap; padding: 20px; gap: 20px; justify-content: center; }
-        .product { border: 1px solid #ddd; padding: 10px; width: 200px; text-align: center; border-radius: 5px; }
-        .product img { width: 100%; height: 200px; object-fit: cover; }
-        .product h3 { font-size: 16px; margin: 10px 0; }
-        .product p { color: #388e3c; font-weight: bold; }
+        .order-container { max-width: 900px; margin: 20px auto; background-color: white; padding: 20px; border-radius: 5px; }
+        h2 { color: #2874f0; }
+        .order-item { display: flex; align-items: center; border-bottom: 1px solid #ddd; padding: 15px 0; }
+        .order-item img { width: 120px; height: 120px; object-fit: cover; margin-right: 20px; border-radius: 5px; }
+        .order-details { flex: 1; }
+        .order-details h3 { margin: 0 0 10px 0; }
+        .order-details p { margin: 5px 0; color: #555; }
+        .order-price { font-weight: bold; color: #388e3c; }
+        .order-status { margin-top: 10px; padding: 5px 10px; border-radius: 3px; display: inline-block; }
+        .pending { background-color: #ffecb3; color: #ff6f00; }
+        .shipped { background-color: #c8e6c9; color: #2e7d32; }
+        .delivered { background-color: #bbdefb; color: #1565c0; }
     </style>
 </head>
 <body>
 
 <header>
     <h1>Flipkart</h1>
-    <div class="search-bar">
-        <input type="text" placeholder="Search for products, brands and more">
-    </div>
     <div class="user-menu">
-        <a href="#" style="color:white; text-decoration:none;">Login</a>
+        <a href="#" style="color:white; text-decoration:none;">My Orders</a>
     </div>
 </header>
 
-<nav>
-    <a href="#">Electronics</a>
-    <a href="#">Fashion</a>
-    <a href="#">Home</a>
-    <a href="#">Appliances</a>
-    <a href="#">More</a>
-</nav>
+<div class="order-container">
+    <h2>My Orders</h2>
 
-<section class="products">
-    <div class="product">
-        <img src="https://via.placeholder.com/200x200.png?text=Product+1" alt="Product 1">
-        <h3>Smartphone XYZ</h3>
-        <p>₹15,999</p>
+    <div class="order-item">
+        <img src="https://via.placeholder.com/120.png?text=Product+1" alt="Product 1">
+        <div class="order-details">
+            <h3>Smartphone XYZ</h3>
+            <p>Order ID: 1234567890</p>
+            <p>Quantity: 1</p>
+            <p class="order-price">₹15,999</p>
+            <span class="order-status shipped">Shipped</span>
+        </div>
     </div>
-    <div class="product">
-        <img src="https://via.placeholder.com/200x200.png?text=Product+2" alt="Product 2">
-        <h3>Headphones ABC</h3>
-        <p>₹1,299</p>
+
+    <div class="order-item">
+        <img src="https://via.placeholder.com/120.png?text=Product+2" alt="Product 2">
+        <div class="order-details">
+            <h3>Wireless Headphones ABC</h3>
+            <p>Order ID: 0987654321</p>
+            <p>Quantity: 2</p>
+            <p class="order-price">₹2,598</p>
+            <span class="order-status pending">Pending</span>
+        </div>
     </div>
-    <div class="product">
-        <img src="https://via.placeholder.com/200x200.png?text=Product+3" alt="Product 3">
-        <h3>Smart TV 50"</h3>
-        <p>₹39,999</p>
+
+    <div class="order-item">
+        <img src="https://via.placeholder.com/120.png?text=Product+3" alt="Product 3">
+        <div class="order-details">
+            <h3>Smart TV 50"</h3>
+            <p>Order ID: 1122334455</p>
+            <p>Quantity: 1</p>
+            <p class="order-price">₹39,999</p>
+            <span class="order-status delivered">Delivered</span>
+        </div>
     </div>
-    <div class="product">
-        <img src="https://via.placeholder.com/200x200.png?text=Product+4" alt="Product 4">
-        <h3>Laptop 2025</h3>
-        <p>₹55,999</p>
-    </div>
-</section>
+</div>
 
 </body>
 </html>
